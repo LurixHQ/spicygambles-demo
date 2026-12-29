@@ -1,0 +1,118 @@
+{
+  "ok": false,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-06323a7b-43c1-4c8a-974c-cb216c82a49b/",
+  "duration_ms": 95557.114889,
+  "output_dir": "/home/hatch/workspace/ts-spaces/spicygambles-demo-website/audits/2026-12-16T15-51-27Z-495685845",
+  "nav_status": null,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": null,
+      "fullpage_screenshot_path": null
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": null
+    }
+  },
+  "targets": null,
+  "mobile_layout": null,
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [],
+    "mobile": []
+  },
+  "images": {
+    "total": 0,
+    "broken": [],
+    "duplicate": [],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [
+    "mobile capture failed: goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://artifact-capture.invalid/spaces/v2/hatch-audit-06323a7b-43c1-4c8a-974c-cb216c82a49b/\", waiting until \"domcontentloaded\"\n",
+    "mobile capture failed: goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://artifact-capture.invalid/spaces/v2/hatch-audit-06323a7b-43c1-4c8a-974c-cb216c82a49b/\", waiting until \"domcontentloaded\"\n"
+  ],
+  "console_warnings": [
+    "console.warn: []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content. (https://artifact-capture.invalid/spaces/v2/hatch-audit-06323a7b-43c1-4c8a-974c-cb216c82a49b/)",
+    "console.warn: []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content. (https://artifact-capture.invalid/spaces/v2/hatch-audit-06323a7b-43c1-4c8a-974c-cb216c82a49b/)"
+  ],
+  "external_fetch_failures": 7,
+  "external_fetch_failure_samples": [
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700;800;900&display=swap)",
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700;800;900&display=swap)",
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700;800;900&display=swap)",
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700;800;900&display=swap)",
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700;800;900&display=swap)"
+  ],
+  "blocked_requests": [],
+  "external_requests": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700;800;900&display=swap",
+      "method": "GET",
+      "resource_type": "stylesheet"
+    }
+  ],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 8,
+      "bytes_up": 15808,
+      "bytes_down": 18633
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "port": 443,
+      "connects": 7,
+      "bytes_up": 0,
+      "bytes_down": 0,
+      "policy_denied": true
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 0,
+  "aria_snapshot": null,
+  "document_text": null,
+  "audit_session_id": "17d4bbfa-7cfc-4be3-a131-c21980f6eee8",
+  "readiness": {
+    "desktop": null,
+    "mobile": null
+  },
+  "color_scheme": null,
+  "mobile_ms": 30774.233655999997,
+  "error": "desktop capture failed: goto: Timeout 15000ms exceeded.\nCall log:\n  - navigating to \"https://artifact-capture.invalid/spaces/v2/hatch-audit-06323a7b-43c1-4c8a-974c-cb216c82a49b/\", waiting until \"domcontentloaded\"\n",
+  "desktop_ms": 31402.701953000003,
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": true,
+    "concurrent_mobile_retry": true,
+    "shared_launch_failed": false,
+    "nav_retries": 4,
+    "settle_retries": 0
+  }
+}

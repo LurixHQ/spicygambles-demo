@@ -1,0 +1,8 @@
+{
+  "description": "A demo rewards website for Kick casino streamer SpicyGambles, showing his casino codes and an upcoming leaderboard.",
+  "entry": "index.html",
+  "name": "SpicyGambles Demo Website",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "spicygambles-demo-website"
+}

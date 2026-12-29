@@ -1,0 +1,366 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-7ada057f-a907-48e9-a69a-2e5d2b6c0fa2/",
+  "duration_ms": 46701.980046000004,
+  "output_dir": "/home/hatch/workspace/ts-spaces/spicygambles-demo-website/audits/2026-12-16T16-14-49Z-995875438",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/spicygambles-demo-website/audits/2026-12-16T16-14-49Z-995875438/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/ts-spaces/spicygambles-demo-website/audits/2026-12-16T16-14-49Z-995875438/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/spicygambles-demo-website/audits/2026-12-16T16-14-49Z-995875438/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [
+      {
+        "tag": "span",
+        "text": "High rollers welcome ✦",
+        "kind": "past_viewport",
+        "overflow_px": 182,
+        "bbox": [
+          1379,
+          894,
+          243,
+          33
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Giveaways on stream ✦",
+        "kind": "past_viewport",
+        "overflow_px": 417,
+        "bbox": [
+          1622,
+          889,
+          235,
+          32
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Keno saves the day ✦",
+        "kind": "past_viewport",
+        "overflow_px": 632,
+        "bbox": [
+          1856,
+          884,
+          216,
+          32
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "The vault opens soon ✦",
+        "kind": "past_viewport",
+        "overflow_px": 865,
+        "bbox": [
+          2071,
+          879,
+          234,
+          32
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Zeroswrld ✦",
+        "kind": "past_viewport",
+        "overflow_px": 1012,
+        "bbox": [
+          2305,
+          876,
+          147,
+          31
+        ]
+      },
+      {
+        "tag": "div",
+        "text": "Soon",
+        "kind": "past_viewport",
+        "overflow_px": 20,
+        "bbox": [
+          923,
+          3234,
+          538,
+          272
+        ]
+      }
+    ],
+    "mobile": [
+      {
+        "tag": "span",
+        "text": "High rollers welcome ✦",
+        "kind": "past_viewport",
+        "overflow_px": 11,
+        "bbox": [
+          158,
+          1141,
+          243,
+          33
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Giveaways on stream ✦",
+        "kind": "past_viewport",
+        "overflow_px": 246,
+        "bbox": [
+          401,
+          1137,
+          235,
+          32
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Keno saves the day ✦",
+        "kind": "past_viewport",
+        "overflow_px": 461,
+        "bbox": [
+          635,
+          1132,
+          216,
+          32
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "The vault opens soon ✦",
+        "kind": "past_viewport",
+        "overflow_px": 694,
+        "bbox": [
+          850,
+          1127,
+          234,
+          32
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Zeroswrld ✦",
+        "kind": "past_viewport",
+        "overflow_px": 841,
+        "bbox": [
+          1084,
+          1124,
+          147,
+          31
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Code “Spicy” ✦",
+        "kind": "past_viewport",
+        "overflow_px": 1006,
+        "bbox": [
+          1231,
+          1121,
+          165,
+          31
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "High rollers welcome ✦",
+        "kind": "past_viewport",
+        "overflow_px": 1248,
+        "bbox": [
+          1395,
+          1116,
+          243,
+          33
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Giveaways on stream ✦",
+        "kind": "past_viewport",
+        "overflow_px": 1482,
+        "bbox": [
+          1637,
+          1111,
+          235,
+          32
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Keno saves the day ✦",
+        "kind": "past_viewport",
+        "overflow_px": 1698,
+        "bbox": [
+          1872,
+          1106,
+          216,
+          32
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "The vault opens soon ✦",
+        "kind": "past_viewport",
+        "overflow_px": 1931,
+        "bbox": [
+          2087,
+          1101,
+          234,
+          32
+        ]
+      },
+      {
+        "tag": "span",
+        "text": "Zeroswrld ✦",
+        "kind": "past_viewport",
+        "overflow_px": 2078,
+        "bbox": [
+          2321,
+          1098,
+          147,
+          31
+        ]
+      },
+      {
+        "tag": "div",
+        "text": "Soon",
+        "kind": "past_viewport",
+        "overflow_px": 6,
+        "bbox": [
+          175,
+          3952,
+          221,
+          112
+        ]
+      }
+    ]
+  },
+  "images": {
+    "total": 1,
+    "broken": [],
+    "duplicate": [],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-7ada057f-a907-48e9-a69a-2e5d2b6c0fa2/assets/mascot.webp"
+    ],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [
+    "console.warn: []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content. (https://artifact-capture.invalid/spaces/v2/hatch-audit-7ada057f-a907-48e9-a69a-2e5d2b6c0fa2/)",
+    "console.warn: []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content. (https://artifact-capture.invalid/spaces/v2/hatch-audit-7ada057f-a907-48e9-a69a-2e5d2b6c0fa2/)"
+  ],
+  "external_fetch_failures": 0,
+  "external_fetch_failure_samples": [],
+  "blocked_requests": [],
+  "external_requests": [],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 3944,
+      "bytes_down": 4658
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 12,
+  "aria_snapshot": "- navigation \"Main\":\n  - link \"SpicyGambles home\":\n    - /url: \"#top\"\n    - text: SG SPICY\n    - emphasis: GAMBLES\n  - link \"Codes\":\n    - /url: \"#rewards\"\n  - link \"VIP\":\n    - /url: \"#vip\"\n  - link \"Leaderboard\":\n    - /url: \"#leaderboard\"\n  - link \"Socials\":\n    - /url: \"#socials\"\n  - link \"Watch on Kick\":\n    - /url: https://kick.com/spicygambles\n- banner:\n  - text: yo, welcome to zeroswrld ↓\n  - heading \"SpicyGambles\" [level=1]: Spicy Gambles\n  - paragraph:\n    - text: I stream slots & casino on Kick, run giveaways for the chat, and yeah —\n    - strong: keno keeps saving the day.\n    - text: And if you play big? You're in the right room. My codes are below, leaderboard's coming. Don't sleep on it.\n  - link \"Watch the stream\":\n    - /url: https://kick.com/spicygambles\n  - link \"Get the codes ↓\":\n    - /url: \"#rewards\"\n  - paragraph: Giveaways most streams · high rollers looked after · 18+\n  - img \"SpicyGambles mascot — an orange cat in gold headphones and a purple hoodie, sitting among gold casino chips with a chili pepper by its ear\"\n  - text: Use code Spicy Giveaways On stream the real boss ↑\n- text: \"straight from the #code-link channel\"\n- heading \"Use my codes\" [level=2]\n- paragraph: Two sites. That's it. Sign up under the code so your play actually counts when the leaderboard opens.\n- article:\n  - text: Where I play most\n  - heading \"Treasure.gg\" [level=3]\n  - paragraph:\n    - text: Cases, case battles, originals. Home of the\n    - strong: $500 start\n    - text: and the keno hits. The code's literally just my name.\n  - text: Promo code Spicy\n  - button \"Copy code\"\n  - link \"Play on Treasure.gg →\":\n    - /url: https://treasure.gg/r/spicy\n  - paragraph: treasure.gg/r/spicy\n- article:\n  - text: Crypto casino\n  - heading \"Rainbet\" [level=3]\n  - paragraph:\n    - text: Bitcoin games, fast cashouts, no drama. Sign up under\n    - strong: zeroswrld\n    - text: and come play alongside the stream.\n  - text: Referral code zeroswrld\n  - button \"Copy code\"\n  - link \"Play on Rainbet →\":\n    - /url: https://rainbet.com/?r=zeroswrld\n  - paragraph: rainbet.com/?r=zeroswrld\n- text: 1 Copy a code 2 Sign up under it 3 You're in that's the whole tutorial —the high rollers' table—\n- heading \"Play big? Sit with us.\" [level=2]\n- paragraph: Real talk — if you're betting big, you shouldn't get treated like everyone else. Play under my code and I'll look after you properly. No forms, no application stuff. I see who's playing, I know who's who.\n- heading \"I look after my big players\" [level=3]\n- paragraph: You're not a ticket number to me. Putting real money through the code? Then you get treated like it. Simple as that.\n- heading \"You hear it first\" [level=3]\n- paragraph: New codes, bigger giveaways, the leaderboard dropping — my big players know before I post it anywhere.\n- heading \"Top spots are earned\" [level=3]\n- paragraph: No participation trophies. When the leaderboard opens, the names at the top will be the ones who actually played.\n- link \"Play under code “Spicy”\":\n  - /url: https://treasure.gg/r/spicy\n- link \"Watch how we play first\":\n  - /url: https://kick.com/spicygambles\n- paragraph: Playing big somewhere else? Move it under the code and come say hi in chat.\n- text: not yet. stop asking (jk)\n- heading \"Leaderboard? Soon.\" [level=2]\n- paragraph: Yeah, it's coming. I'm not putting up some fake table with made-up names though — when it drops it'll be real, and it'll be the big players at the top. Get under the code now and your play already counts.\n- text: 01 ? ? ? ? ? Sealed 02 ? ? ? ? ? Sealed 03 ? ? ? ? ? Sealed\n- link \"Follow on Kick\":\n  - /url: https://kick.com/spicygambles\n- link \"I'll post it on X first\":\n  - /url: https://x.com/zeroswrlds\n- button \"Sealed leaderboard vault — tap to try opening it\"\n- paragraph: go on, try it. it won't open.\n- text: come say hi\n- heading \"Find me here\" [level=2]\n- link \"Kick @SpicyGambles Where the streams and giveaways happen. Come hang in chat.\":\n  - /url: https://kick.com/spicygambles\n  - heading \"Kick @SpicyGambles\" [level=3]\n  - paragraph: Where the streams and giveaways happen. Come hang in chat.\n- link \"X @zeroswrlds Clips and big hits. Like + comment + repost, you know the drill.\":\n  - /url: https://x.com/zeroswrlds\n  - heading \"X @zeroswrlds\" [level=3]\n  - paragraph: Clips and big hits. Like + comment + repost, you know the drill.\n- link \"Discord Zeroswrld Code links and stream alerts. The invite's on my Kick page.\":\n  - /url: https://kick.com/spicygambles\n  - heading \"Discord Zeroswrld\" [level=3]\n  - paragraph: Code links and stream alerts. The invite's on my Kick page.\n- contentinfo:\n  - link \"Kick\":\n    - /url: https://kick.com/spicygambles\n  - link \"X / Twitter\":\n    - /url: https://x.com/zeroswrlds\n  - link \"Treasure.gg · Spicy\":\n    - /url: https://treasure.gg/r/spicy\n  - link \"Rainbet · zeroswrld\":\n    - /url: https://rainbet.com/?r=zeroswrld\n  - link \"The Vault\":\n    - /url: \"#leaderboard\"\n  - paragraph: SpicyGambles · Zeroswrld — demo concept. 18+ only. Gambling's risky; only play what you can afford to lose, and check the laws where you live.\n  - text: 18+\n- status",
+  "document_text": {
+    "path": "/home/hatch/workspace/ts-spaces/spicygambles-demo-website/audits/2026-12-16T16-14-49Z-995875438/document-text.txt",
+    "chars": 3930,
+    "truncated": false,
+    "visible_words": 557
+  },
+  "audit_session_id": "b7396ae6-33e1-4161-8329-106d1b7e1ed1",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 26630,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 25195,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "dark",
+    "media_dependent": null,
+    "dark_frame": false
+  },
+  "mobile_ms": 33013.684541,
+  "cold_launch_ms": 1852.447199,
+  "desktop_ms": 43943.66239899999,
+  "quality_probes_telemetry": {
+    "probes_measured": false,
+    "probes_desktop_complete": false,
+    "probes_mobile_complete": false,
+    "probes_timed_out": true,
+    "probes_surfaced": false,
+    "probes_ms": 1569,
+    "contrast_light_count": 0,
+    "contrast_dark_count": 0,
+    "mobile_small_text_count": 4,
+    "mobile_small_targets_count": 0,
+    "unnamed_controls_count": 0,
+    "unlabeled_inputs_count": 0,
+    "hidden_focus_outline_count": 0,
+    "broken_local_images_count": 0,
+    "narrow_column": false,
+    "width_utilization_pct": 92,
+    "wide_inputs_count": 0,
+    "raw_emoji_tofu_count": 0,
+    "clickable_non_semantic_count": 0,
+    "ui_alignment_leads_count": 0,
+    "blocking_defect_count": 4
+  },
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0,
+    "mobile_overflow_px": 0
+  }
+}
